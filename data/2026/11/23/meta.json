@@ -1,0 +1,44 @@
+{
+  "date": "2026/11/23",
+  "topics": [
+    {
+      "title": "What AI models get wrong when they write Three.js scenes, and what the month's hand-built work measured instead",
+      "brief_file": "threejs-ai-written-3d-scenes.md",
+      "tags": [
+        "three-js",
+        "webgpu-tsl",
+        "coding-agents",
+        "version-drift",
+        "visual-feedback-loops",
+        "hand-built-graphics"
+      ],
+      "connections": []
+    },
+    {
+      "title": "Walk Score, and what a walkability number leaves out",
+      "brief_file": "walk-score-walkability-ratings.md",
+      "tags": [
+        "walk-score",
+        "walkability",
+        "housing-search",
+        "urban-planning",
+        "location-data",
+        "neighbourhood-choice"
+      ],
+      "connections": []
+    },
+    {
+      "title": "Carnegie Mellon's doer effect, and what a lecture is worth once you randomise it",
+      "brief_file": "cmu-oli-doer-effect.md",
+      "tags": [
+        "learning-science",
+        "doer-effect",
+        "carnegie-mellon",
+        "open-courseware",
+        "practice-testing",
+        "causal-inference"
+      ],
+      "connections": []
+    }
+  ]
+}

@@ -193,6 +193,9 @@
     474,
     476,
     478,
+    480,
+    482,
+    484,
     49,
     56,
     58,
@@ -6072,6 +6075,110 @@
       "date": "2026/10/24",
       "slug": "function-health-blood-test-memberships",
       "path": "data/2026/10/24/function-health-blood-test-memberships.md"
+    },
+    {
+      "title": "What AI models get wrong when they write Three.js scenes, and what the month's hand-built work measured instead",
+      "tokens": [
+        "agents",
+        "ai",
+        "built",
+        "coding",
+        "drift",
+        "feedback",
+        "get",
+        "graphics",
+        "hand",
+        "instead",
+        "js",
+        "loops",
+        "measured",
+        "models",
+        "month",
+        "scenes",
+        "they",
+        "three",
+        "tsl",
+        "version",
+        "visual",
+        "webgpu",
+        "when",
+        "work",
+        "write",
+        "wrong"
+      ],
+      "tags": [
+        "three-js",
+        "webgpu-tsl",
+        "coding-agents",
+        "version-drift",
+        "visual-feedback-loops",
+        "hand-built-graphics"
+      ],
+      "date": "2026/11/23",
+      "slug": "threejs-ai-written-3d-scenes",
+      "path": "data/2026/11/23/threejs-ai-written-3d-scenes.md"
+    },
+    {
+      "title": "Walk Score, and what a walkability number leaves out",
+      "tokens": [
+        "choice",
+        "data",
+        "housing",
+        "leaves",
+        "location",
+        "neighbourhood",
+        "number",
+        "out",
+        "planning",
+        "score",
+        "search",
+        "urban",
+        "walk",
+        "walkability"
+      ],
+      "tags": [
+        "walk-score",
+        "walkability",
+        "housing-search",
+        "urban-planning",
+        "location-data",
+        "neighbourhood-choice"
+      ],
+      "date": "2026/11/23",
+      "slug": "walk-score-walkability-ratings",
+      "path": "data/2026/11/23/walk-score-walkability-ratings.md"
+    },
+    {
+      "title": "Carnegie Mellon's doer effect, and what a lecture is worth once you randomise it",
+      "tokens": [
+        "carnegie",
+        "causal",
+        "courseware",
+        "doer",
+        "effect",
+        "inference",
+        "learning",
+        "lecture",
+        "mellon",
+        "once",
+        "open",
+        "practice",
+        "randomise",
+        "science",
+        "testing",
+        "worth"
+      ],
+      "tags": [
+        "learning-science",
+        "doer-effect",
+        "carnegie-mellon",
+        "open-courseware",
+        "practice-testing",
+        "causal-inference"
+      ],
+      "date": "2026/11/23",
+      "slug": "cmu-oli-doer-effect",
+      "path": "data/2026/11/23/cmu-oli-doer-effect.md"
     }
   ]
 }
