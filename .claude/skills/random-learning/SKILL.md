@@ -35,7 +35,14 @@ Assert the `last30days` engine before relying on it (pin against version skew):
 run a `--diagnose` check against the resolved engine and confirm its version. It
 may be installed as a user skill (`~/.claude/skills/last30days`) or as a Claude
 Code plugin (`~/.claude/plugins/cache/last30days-skill/<version>/skills/last30days`);
-resolve whichever exists. If it can't be resolved, abort.
+resolve whichever exists. **When several version directories exist, resolve the
+HIGHEST one** — the plugin cache keeps superseded versions (e.g. `3.3.2` sat
+next to `4.10.0` after an upgrade), and picking the wrong one silently reverts
+real fixes. v4.0.6 restored keyless Reddit after reddit.com began returning 403
+to unauthenticated search; running 3.x again would make Reddit look like a quiet
+topic instead of a dead source. Also note v4 takes the research topic as a
+POSITIONAL argument — `--search` now selects a *source*, not a query.
+If it can't be resolved, abort.
 
 ## Sequence
 
