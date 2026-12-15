@@ -1,0 +1,44 @@
+{
+  "date": "2026/12/15",
+  "topics": [
+    {
+      "title": "Hevy, Strong, and what a training log loses when it changes apps",
+      "brief_file": "hevy-strong-workout-log-ownership.md",
+      "tags": [
+        "workout-tracker-apps",
+        "data-portability",
+        "hevy",
+        "strong-app",
+        "csv-export",
+        "open-source-fitness"
+      ],
+      "connections": []
+    },
+    {
+      "title": "BetterDisplay, and what HiDPI scaling on a non-Retina monitor actually costs",
+      "brief_file": "betterdisplay-mac-hidpi-scaling.md",
+      "tags": [
+        "betterdisplay",
+        "macos-display-scaling",
+        "hidpi",
+        "virtual-displays",
+        "sidecar",
+        "subpixel-antialiasing"
+      ],
+      "connections": []
+    },
+    {
+      "title": "XcodeBuildMCP, and what it takes for a coding agent to drive the iOS Simulator",
+      "brief_file": "xcodebuildmcp-agents-ios-simulator.md",
+      "tags": [
+        "xcodebuildmcp",
+        "ios-simulator",
+        "coding-agents",
+        "mcp-servers",
+        "mobile-ui-testing",
+        "cloud-mac-costs"
+      ],
+      "connections": []
+    }
+  ]
+}

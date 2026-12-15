@@ -196,7 +196,10 @@
     480,
     482,
     484,
+    486,
+    488,
     49,
+    490,
     56,
     58,
     60,
@@ -6179,6 +6182,103 @@
       "date": "2026/11/23",
       "slug": "cmu-oli-doer-effect",
       "path": "data/2026/11/23/cmu-oli-doer-effect.md"
+    },
+    {
+      "title": "Hevy, Strong, and what a training log loses when it changes apps",
+      "tokens": [
+        "app",
+        "apps",
+        "changes",
+        "csv",
+        "data",
+        "export",
+        "fitness",
+        "hevy",
+        "log",
+        "loses",
+        "open",
+        "portability",
+        "source",
+        "strong",
+        "tracker",
+        "training",
+        "when",
+        "workout"
+      ],
+      "tags": [
+        "workout-tracker-apps",
+        "data-portability",
+        "hevy",
+        "strong-app",
+        "csv-export",
+        "open-source-fitness"
+      ],
+      "date": "2026/12/15",
+      "slug": "hevy-strong-workout-log-ownership",
+      "path": "data/2026/12/15/hevy-strong-workout-log-ownership.md"
+    },
+    {
+      "title": "BetterDisplay, and what HiDPI scaling on a non-Retina monitor actually costs",
+      "tokens": [
+        "actually",
+        "antialiasing",
+        "betterdisplay",
+        "costs",
+        "display",
+        "displays",
+        "hidpi",
+        "macos",
+        "monitor",
+        "non",
+        "retina",
+        "scaling",
+        "sidecar",
+        "subpixel",
+        "virtual"
+      ],
+      "tags": [
+        "betterdisplay",
+        "macos-display-scaling",
+        "hidpi",
+        "virtual-displays",
+        "sidecar",
+        "subpixel-antialiasing"
+      ],
+      "date": "2026/12/15",
+      "slug": "betterdisplay-mac-hidpi-scaling",
+      "path": "data/2026/12/15/betterdisplay-mac-hidpi-scaling.md"
+    },
+    {
+      "title": "XcodeBuildMCP, and what it takes for a coding agent to drive the iOS Simulator",
+      "tokens": [
+        "agent",
+        "agents",
+        "cloud",
+        "coding",
+        "costs",
+        "drive",
+        "ios",
+        "mac",
+        "mcp",
+        "mobile",
+        "servers",
+        "simulator",
+        "takes",
+        "testing",
+        "ui",
+        "xcodebuildmcp"
+      ],
+      "tags": [
+        "xcodebuildmcp",
+        "ios-simulator",
+        "coding-agents",
+        "mcp-servers",
+        "mobile-ui-testing",
+        "cloud-mac-costs"
+      ],
+      "date": "2026/12/15",
+      "slug": "xcodebuildmcp-agents-ios-simulator",
+      "path": "data/2026/12/15/xcodebuildmcp-agents-ios-simulator.md"
     }
   ]
 }
