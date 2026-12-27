@@ -84,3 +84,63 @@ def test_tags_string_not_char_split(self_repo):
     bad = self_repo / "2026-w17" / "2026-04-23-000051-strtags.md"
     bad.write_text('+++\nid = 51\nkind = "url"\nurl = "https://y.example"\ntitle = "t"\ntags = "rust"\n+++\n\nbody\n')
     assert parse_entry(bad)["tags"] == []   # a bare string is dropped, never split into ['r','u',...]
+
+
+# ---- links/ (the `to` v2 layout) ------------------------------------------------
+
+V2_ENTRY = """+++
+url = "https://example.org/tide-clock"
+title = "The Tide Clock"
+saved = "{saved}"
+{note}
++++
+
+{text}
+"""
+
+
+def write_v2(repo, name="2026-12-28-the-tide-clock.md", saved="2026-12-28T12:00:00.000Z",
+             note='why = "a clock that only knows the sea"', text="How the clock works."):
+    links = repo / "links"
+    links.mkdir(exist_ok=True)
+    path = links / name
+    path.write_text(V2_ENTRY.format(saved=saved, note=note, text=text))
+    return path
+
+
+def test_collects_v2_link(self_repo):
+    write_v2(self_repo)
+    entry = next(e for e in collect_entries(self_repo) if e["title"] == "The Tide Clock")
+    assert entry["kind"] == "url"
+    assert entry["why"] == "a clock that only knows the sea"
+    assert entry["description"] == "How the clock works."
+    assert entry["local_date"] == "2026-12-28"
+
+
+def test_v2_id_is_stable_and_reveals_nothing(self_repo):
+    # retired_ids are committed to a public repo, so an id must not name the link.
+    path = write_v2(self_repo)
+    first = parse_entry(path)["id"]
+    assert first == parse_entry(path)["id"]
+    assert "tide" not in first and "example" not in first
+
+
+def test_excludes_retired_v2_link(self_repo):
+    retired = parse_entry(write_v2(self_repo))["id"]
+    assert retired not in {e["id"] for e in collect_entries(self_repo, retired_ids={retired})}
+
+
+def test_skips_v2_copy_of_a_v1_link(self_repo):
+    # Moving to v2 copies old links into links/ with the same save time.
+    write_v2(self_repo, saved="2026-04-21T23:59:34Z")
+    assert {e["id"] for e in collect_entries(self_repo, retired_ids={13})} == {27}
+
+
+def test_v2_guess_is_not_passed_off_as_a_why(self_repo):
+    entry = parse_entry(write_v2(self_repo, note='guess = "likes boats"'))
+    assert entry["why"] == ""
+
+
+def test_v2_page_text_is_shortened(self_repo):
+    entry = parse_entry(write_v2(self_repo, text="word " * 5000))
+    assert len(entry["description"]) <= 1500

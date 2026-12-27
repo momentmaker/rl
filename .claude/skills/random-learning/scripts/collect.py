@@ -1,7 +1,8 @@
 """Collect eligible entries from the private `self` link library.
 
-Syncs `self` (clone-or-pull), walks its ``YYYY-wNN/`` week dirs, parses each
-entry's TOML frontmatter (``+++ ... +++``) + body + personal ``why?`` note,
+Syncs `self` (clone-or-pull), walks its ``YYYY-wNN/`` week dirs and its
+``links/`` dir (where `to` v2 saves new links), parses each entry's TOML
+frontmatter (``+++ ... +++``) + body + personal ``why?`` note,
 classifies eligibility, and emits a normalized JSON list to stdout. Retired
 ids and reflection/echo files are excluded.
 
@@ -12,6 +13,7 @@ than silently running on a stale cache.
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import re
 import subprocess
@@ -21,6 +23,8 @@ from datetime import date
 from pathlib import Path
 
 DEFAULT_ALLOWLIST = ("url",)
+V2_DIR = "links"
+V2_DESCRIPTION_CHARS = 1500  # v2 files hold the whole page, not a summary
 _FRONTMATTER_RE = re.compile(r"^\+\+\+\s*\n(.*?)\n\+\+\+\s*\n?(.*)$", re.DOTALL)
 _WHY_RE = re.compile(r"#\s*why\??\s*\n", re.IGNORECASE)
 _ISO_TS_RE = re.compile(r"^\s*\d{4}-\d{2}-\d{2}T[\d:]+Z?\s*$")
@@ -54,6 +58,25 @@ def _extract_description(body: str) -> str:
     return " ".join(lines).strip()
 
 
+def _parse_v2(path: Path, meta: dict, body: str) -> dict:
+    """A `to` v2 link. Its id is hashed because retired ids are committed to a public repo."""
+    saved = str(meta.get("saved", ""))
+    url = meta.get("url", "")
+    return {
+        "id": "v2-" + hashlib.sha256(f"{saved} {url}".encode()).hexdigest()[:16],
+        "title": meta.get("title", ""),
+        "url": url,
+        "tags": [],
+        "kind": "url",
+        "captured_at": saved,
+        "iso_week": None,
+        "local_date": saved[:10],
+        "why": meta.get("why", ""),
+        "description": " ".join(body.split())[:V2_DESCRIPTION_CHARS],
+        "path": str(path),
+    }
+
+
 def parse_entry(path: Path) -> dict | None:
     """Parse one entry file into a normalized record, or None if it isn't an entry."""
     text = path.read_text(encoding="utf-8", errors="replace")
@@ -65,6 +88,8 @@ def parse_entry(path: Path) -> dict | None:
     except tomllib.TOMLDecodeError:
         return None
     body = m.group(2)
+    if path.parent.name == V2_DIR:
+        return _parse_v2(path, meta, body)
     raw_tags = meta.get("tags", [])
     tags = [str(t) for t in raw_tags] if isinstance(raw_tags, list) else []
     return {
@@ -89,12 +114,15 @@ def is_eligible(entry: dict, allowlist=DEFAULT_ALLOWLIST) -> bool:
 def collect(self_dir, retired_ids=(), allowlist=DEFAULT_ALLOWLIST) -> list[dict]:
     """Walk `self`, return eligible, non-retired entries as normalized records."""
     retired = set(retired_ids)
+    parsed = [parse_entry(path) for path in sorted(Path(self_dir).rglob("*.md")) if not is_special_file(path)]
+    entries = [entry for entry in parsed if entry is not None]
+    # Moving to v2 copied old links into links/ with the same save time. Those were already mined.
+    v1_times = {e["captured_at"] for e in entries if Path(e["path"]).parent.name != V2_DIR}
     out = []
-    for path in sorted(Path(self_dir).rglob("*.md")):
-        if is_special_file(path):
+    for entry in entries:
+        if not is_eligible(entry, allowlist):
             continue
-        entry = parse_entry(path)
-        if entry is None or not is_eligible(entry, allowlist):
+        if Path(entry["path"]).parent.name == V2_DIR and entry["captured_at"] in v1_times:
             continue
         if entry.get("id") in retired:
             continue
