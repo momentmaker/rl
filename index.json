@@ -218,7 +218,10 @@
     92,
     94,
     96,
-    99
+    99,
+    "v2-bd3afe11fdb77889",
+    "v2-d34a14311512e58b",
+    "v2-dfc39b41c8e178c4"
   ],
   "topics": [
     {
@@ -6279,6 +6282,100 @@
       "date": "2026/12/15",
       "slug": "xcodebuildmcp-agents-ios-simulator",
       "path": "data/2026/12/15/xcodebuildmcp-agents-ios-simulator.md"
+    },
+    {
+      "title": "Prime Intellect, Nous Psyche, and who really supplies the computers when a crowd trains a model",
+      "tokens": [
+        "compute",
+        "computers",
+        "crowd",
+        "crypto",
+        "decentralized",
+        "distributed",
+        "incentives",
+        "intellect",
+        "model",
+        "models",
+        "nous",
+        "open",
+        "prime",
+        "psyche",
+        "really",
+        "supplies",
+        "training",
+        "trains",
+        "when",
+        "who"
+      ],
+      "tags": [
+        "decentralized-training",
+        "open-models",
+        "prime-intellect",
+        "nous-psyche",
+        "distributed-compute",
+        "crypto-incentives"
+      ],
+      "date": "2026/12/29",
+      "slug": "decentralized-training-prime-intellect-psyche",
+      "path": "data/2026/12/29/decentralized-training-prime-intellect-psyche.md"
+    },
+    {
+      "title": "Agarwood, and what the wood behind Japanese incense costs now",
+      "tokens": [
+        "agarwood",
+        "behind",
+        "cites",
+        "costs",
+        "incense",
+        "japanese",
+        "kodo",
+        "kyara",
+        "now",
+        "trade",
+        "wildlife",
+        "wood"
+      ],
+      "tags": [
+        "agarwood",
+        "japanese-incense",
+        "kodo",
+        "kyara",
+        "cites",
+        "wildlife-trade"
+      ],
+      "date": "2026/12/29",
+      "slug": "agarwood-japanese-incense-supply",
+      "path": "data/2026/12/29/agarwood-japanese-incense-supply.md"
+    },
+    {
+      "title": "Ruffle, and what of the Flash web still doesn't run",
+      "tokens": [
+        "archive",
+        "doesn",
+        "emulation",
+        "flash",
+        "flashpoint",
+        "history",
+        "maintenance",
+        "open",
+        "preservation",
+        "ruffle",
+        "run",
+        "source",
+        "still",
+        "web"
+      ],
+      "tags": [
+        "flash-preservation",
+        "ruffle",
+        "emulation",
+        "flashpoint-archive",
+        "web-history",
+        "open-source-maintenance"
+      ],
+      "date": "2026/12/29",
+      "slug": "ruffle-flash-emulation-gaps",
+      "path": "data/2026/12/29/ruffle-flash-emulation-gaps.md"
     }
   ]
 }
