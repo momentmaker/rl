@@ -219,9 +219,12 @@
     94,
     96,
     99,
+    "v2-1920432284207a46",
+    "v2-3c71c15e392c9f5f",
     "v2-bd3afe11fdb77889",
     "v2-d34a14311512e58b",
-    "v2-dfc39b41c8e178c4"
+    "v2-dfc39b41c8e178c4",
+    "v2-f3273f24a5fba98d"
   ],
   "topics": [
     {
@@ -6376,6 +6379,99 @@
       "date": "2026/12/29",
       "slug": "ruffle-flash-emulation-gaps",
       "path": "data/2026/12/29/ruffle-flash-emulation-gaps.md"
+    },
+    {
+      "title": "Lean, and what a machine-checked proof about real software leaves unproven",
+      "tokens": [
+        "checked",
+        "correctness",
+        "cryptography",
+        "formal",
+        "lean",
+        "leaves",
+        "machine",
+        "proof",
+        "proving",
+        "real",
+        "signal",
+        "software",
+        "theorem",
+        "unproven",
+        "verification"
+      ],
+      "tags": [
+        "formal-verification",
+        "lean",
+        "theorem-proving",
+        "cryptography",
+        "signal",
+        "software-correctness"
+      ],
+      "date": "2026/12/31",
+      "slug": "lean-proofs-real-software",
+      "path": "data/2026/12/31/lean-proofs-real-software.md"
+    },
+    {
+      "title": "GS1 Sunrise 2027, and whether checkouts are ready for QR codes to replace the barcode",
+      "tokens": [
+        "2027",
+        "barcode",
+        "barcodes",
+        "checkouts",
+        "codes",
+        "gs1",
+        "packaging",
+        "point",
+        "qr",
+        "ready",
+        "replace",
+        "retail",
+        "sale",
+        "sunrise",
+        "whether"
+      ],
+      "tags": [
+        "barcodes",
+        "qr-codes",
+        "gs1",
+        "retail",
+        "point-of-sale",
+        "packaging"
+      ],
+      "date": "2026/12/31",
+      "slug": "gs1-sunrise-2027-barcodes",
+      "path": "data/2026/12/31/gs1-sunrise-2027-barcodes.md"
+    },
+    {
+      "title": "Merlin Bird ID, and how often its sound identification is right",
+      "tokens": [
+        "bioacoustics",
+        "bird",
+        "birding",
+        "citizen",
+        "ebird",
+        "id",
+        "identification",
+        "its",
+        "learning",
+        "machine",
+        "merlin",
+        "often",
+        "right",
+        "science",
+        "sound"
+      ],
+      "tags": [
+        "birding",
+        "merlin-bird-id",
+        "bioacoustics",
+        "ebird",
+        "citizen-science",
+        "machine-learning"
+      ],
+      "date": "2026/12/31",
+      "slug": "merlin-bird-id-sound-accuracy",
+      "path": "data/2026/12/31/merlin-bird-id-sound-accuracy.md"
     }
   ]
 }

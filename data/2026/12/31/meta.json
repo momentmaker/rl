@@ -1,0 +1,44 @@
+{
+  "date": "2026/12/31",
+  "topics": [
+    {
+      "title": "Lean, and what a machine-checked proof about real software leaves unproven",
+      "brief_file": "lean-proofs-real-software.md",
+      "tags": [
+        "formal-verification",
+        "lean",
+        "theorem-proving",
+        "cryptography",
+        "signal",
+        "software-correctness"
+      ],
+      "connections": []
+    },
+    {
+      "title": "GS1 Sunrise 2027, and whether checkouts are ready for QR codes to replace the barcode",
+      "brief_file": "gs1-sunrise-2027-barcodes.md",
+      "tags": [
+        "barcodes",
+        "qr-codes",
+        "gs1",
+        "retail",
+        "point-of-sale",
+        "packaging"
+      ],
+      "connections": []
+    },
+    {
+      "title": "Merlin Bird ID, and how often its sound identification is right",
+      "brief_file": "merlin-bird-id-sound-accuracy.md",
+      "tags": [
+        "birding",
+        "merlin-bird-id",
+        "bioacoustics",
+        "ebird",
+        "citizen-science",
+        "machine-learning"
+      ],
+      "connections": []
+    }
+  ]
+}
